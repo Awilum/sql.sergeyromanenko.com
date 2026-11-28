@@ -79,9 +79,9 @@ SQL Введение — это только начало. Полная прог
 
 Загрузки книги
 
-1 635 PDF + EPUB
+1 650 PDF + EPUB
 
-Источник: GitHub API · обновлено 26 ноября 2026 г.
+Источник: GitHub API · обновлено 28 ноября 2026 г.
 
 [PDF + EPUB](https://github.com/Awilum/sql-introduction/releases)
 
