@@ -79,7 +79,7 @@ Each canonical page has an `index.md` representation in the same directory (for 
 
 ## Practice
 
-- [Сертификаты ваших достижений в SQL](https://sql.sergeyromanenko.com/certificate/): Именные сертификаты SQL-тренажёра, тематических миссий, SQL Memory Match и SQL Query Builder. Скачивание PNG высокого разрешения и передача сертификата по ссылке. Формируются прямо в браузере.
+- [Сертификаты ваших достижений в SQL](https://sql.sergeyromanenko.com/certificate/): Именные сертификаты SQL-тренажёра, тематических миссий и игр «Поиск SQL-пар», «Конструктор SQL-запросов» и «Охотник за SQL-ошибками». Скачивание PNG высокого разрешения и передача сертификата по ссылке. Формируются прямо в браузере.
   - [Markdown](https://sql.sergeyromanenko.com/certificate/index.md)
 - [Песочница SQL](https://sql.sergeyromanenko.com/sandbox/): Лёгкая песочница SQL для учебных баз из курсов на Stepik: запросы к базам «Игроки» и «Интернет-магазин», результат таблицей, в Markdown и JSON, экспорт в PNG. Без регистрации.
   - [Markdown](https://sql.sergeyromanenko.com/sandbox/index.md)
@@ -117,12 +117,14 @@ Each canonical page has an `index.md` representation in the same directory (for 
 
 - [SQL Игры](https://sql.sergeyromanenko.com/games/): Интерактивные обучающие игры по SQL. Закрепляйте материал курсов, тренируйте память и проверяйте понимание команд, функций и синтаксиса в игровом формате.
   - [Markdown](https://sql.sergeyromanenko.com/games/index.md)
-- [SQL Memory Match](https://sql.sergeyromanenko.com/games/memory-match/): Интерактивная игра на поиск пар для закрепления основ SQL: команды, функции, фильтрация, агрегаты. Тренируйте память и проверяйте знания курса «SQL Введение».
+- [Поиск SQL-пар](https://sql.sergeyromanenko.com/games/memory-match/): Интерактивная игра на поиск пар для закрепления основ SQL: команды, функции, фильтрация, агрегаты. Тренируйте память и проверяйте знания курса «SQL Введение».
   - [Markdown](https://sql.sergeyromanenko.com/games/memory-match/index.md)
-- [SQL Query Builder](https://sql.sergeyromanenko.com/games/query-builder/): Собирайте SQL-запросы из блоков: SELECT, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT. 10 модулей и 74 задания по всем главам курса «SQL Введение» с проверкой порядка частей запроса.
+- [Конструктор SQL-запросов](https://sql.sergeyromanenko.com/games/query-builder/): Собирайте SQL-запросы из блоков: SELECT, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT. 10 модулей и 74 задания по всем главам курса «SQL Введение» с проверкой порядка частей запроса.
   - [Markdown](https://sql.sergeyromanenko.com/games/query-builder/index.md)
-- [SQL Bug Hunter](https://sql.sergeyromanenko.com/games/sql-bug-hunter/): Детектив сломанных запросов: ожидаемый результат против фактического, реальные данные учебной базы «Игроки», 18 расследований по темам курса «SQL Введение» и сертификат по завершении.
+- [Охотник за SQL-ошибками](https://sql.sergeyromanenko.com/games/sql-bug-hunter/): Детектив сломанных запросов: ожидаемый результат против фактического, реальные данные учебной базы «Игроки», 18 расследований по темам курса «SQL Введение» и сертификат по завершении.
   - [Markdown](https://sql.sergeyromanenko.com/games/sql-bug-hunter/index.md)
+- [SQL-дуэль](https://sql.sergeyromanenko.com/games/sql-query-fighter/): Шесть противников и 48 самостоятельных вопросов по SQL: читайте запрос и данные, выбирайте один из трёх ответов, наносите удары и защищайтесь от контратак. SQLite, таймер, локальный прогресс.
+  - [Markdown](https://sql.sergeyromanenko.com/games/sql-query-fighter/index.md)
 
 ## About
 

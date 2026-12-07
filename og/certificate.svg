@@ -54,8 +54,8 @@
   <text x="100" y="178.0" dominant-baseline="text-before-edge" font-family="Instrument Serif, PT Serif, serif" font-size="70" letter-spacing="-0.015em" fill="#302d29">Сертификаты SQL</text>
   <text x="100" y="250.8" dominant-baseline="text-before-edge" font-family="Instrument Serif, PT Serif, serif" font-size="70" letter-spacing="-0.015em" fill="#302d29">— достижения заслуживают</text>
   <text x="100" y="323.6" dominant-baseline="text-before-edge" font-family="Instrument Serif, PT Serif, serif" font-size="70" letter-spacing="-0.015em" fill="#302d29">признания</text>
-  <text x="100" y="422.4" dominant-baseline="text-before-edge" font-family="Inter, sans-serif" font-size="22" fill="#655d51">Именные сертификаты SQL-тренажёра, тематических миссий, SQL Memory Match и SQL</text>
-  <text x="100" y="454.3" dominant-baseline="text-before-edge" font-family="Inter, sans-serif" font-size="22" fill="#655d51">Query Builder. Скачивание PNG высокого разрешения и передача сертификата по ссылке.…</text>
+  <text x="100" y="422.4" dominant-baseline="text-before-edge" font-family="Inter, sans-serif" font-size="22" fill="#655d51">Именные сертификаты SQL-тренажёра, тематических миссий и игр «Поиск SQL-пар»,</text>
+  <text x="100" y="454.3" dominant-baseline="text-before-edge" font-family="Inter, sans-serif" font-size="22" fill="#655d51">«Конструктор SQL-запросов» и «Охотник за SQL-ошибками». Скачивание PNG высокого…</text>
   <line x1="100" y1="514" x2="1100" y2="514" stroke="#e4dcce" stroke-width="1"/>
   <text x="100" y="556" font-family="Instrument Serif, PT Serif, serif" font-style="italic" font-size="21" fill="#302d29">SQL с нуля до результата</text>
   <text x="1100" y="556" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="14" letter-spacing="0.9" fill="#726857">sql.sergeyromanenko.com</text>

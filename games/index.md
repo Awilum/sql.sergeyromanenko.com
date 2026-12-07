@@ -20,13 +20,13 @@ author: "Сергей Романенко"
 
 Сложность: 3 уровня
 
-### [SQL Memory Match](https://sql.sergeyromanenko.com/games/memory-match/)
+### [Поиск SQL-пар](https://sql.sergeyromanenko.com/games/memory-match/)
 
 Игра по курсу
 
 [«SQL Введение»](https://sql.sergeyromanenko.com/courses/sql-introduction/)
 
-Найдите пары связанных SQL-понятий, команд и объяснений. Закрепляйте материал курса «SQL Введение» в формате классической игры на поиск совпадений.
+Найдите пары связанных SQL-понятий, команд и объяснений. Тренируйте память и закрепляйте основы SQL в формате классической игры на поиск совпадений.
 
 Изучаемые темы:
 
@@ -52,13 +52,13 @@ author: "Сергей Романенко"
 
 Сложность: 3 уровня
 
-### [SQL Query Builder](https://sql.sergeyromanenko.com/games/query-builder/)
+### [Конструктор SQL-запросов](https://sql.sergeyromanenko.com/games/query-builder/)
 
 Игра по курсу
 
 [«SQL Введение»](https://sql.sergeyromanenko.com/courses/sql-introduction/)
 
-Собирайте SQL-запросы из перетасованных блоков: SELECT, WHERE, GROUP BY, HAVING, ORDER BY и LIMIT. Структурная проверка шагов запроса по всем главам курса «SQL Введение».
+Собирайте SQL-запросы из перетасованных блоков: SELECT, WHERE, GROUP BY, HAVING, ORDER BY и LIMIT. Проверяйте структуру и порядок частей запроса.
 
 Изучаемые темы:
 
@@ -90,13 +90,13 @@ BETWEEN, LIKE, IN, NULL
 
 Сложность: 3 уровня
 
-### [SQL Bug Hunter](https://sql.sergeyromanenko.com/games/sql-bug-hunter/)
+### [Охотник за SQL-ошибками](https://sql.sergeyromanenko.com/games/sql-bug-hunter/)
 
 Игра по курсу
 
 [«SQL Введение»](https://sql.sergeyromanenko.com/courses/sql-introduction/)
 
-Расследуйте сломанные SQL-запросы: сравните ожидаемый и фактический результат, найдите ошибку и исправьте её. 18 дел по всем темам курса «SQL Введение».
+Расследуйте сломанные SQL-запросы: сравните ожидаемый и фактический результат, найдите ошибку и исправьте её. 18 дел на выборку, фильтрацию, сортировку и агрегаты.
 
 Изучаемые темы:
 
@@ -120,21 +120,57 @@ LIMIT и OFFSET
 
 [О курсе «SQL Введение»](https://sql.sergeyromanenko.com/courses/sql-introduction/)
 
+10–15 мин
+
+Сложность: 3 уровня
+
+### [SQL-дуэль](https://sql.sergeyromanenko.com/games/sql-query-fighter/)
+
+Игра по курсу
+
+[«SQL Введение»](https://sql.sergeyromanenko.com/courses/sql-introduction/)
+
+Аркадная дуэль по SQL. Отвечайте на самостоятельные вопросы на время, наносите удары противникам и проверяйте, насколько точно вы понимаете запросы и их результаты.
+
+Изучаемые темы:
+
+Базы данных и типы данных
+
+SELECT и DISTINCT
+
+Псевдонимы AS
+
+ORDER BY, LIMIT, OFFSET
+
+WHERE и логика
+
+GROUP BY и HAVING
+
+Агрегатные функции
+
+[Играть →](https://sql.sergeyromanenko.com/games/sql-query-fighter/)
+
+[О курсе «SQL Введение»](https://sql.sergeyromanenko.com/courses/sql-introduction/)
+
 ## Игры как часть образовательной экосистемы
 
 Каждая игра в этом разделе разрабатывается специально как интерактивный тренажёр к конкретному курсу платформы. Игровые механики помогают перевести абстрактный синтаксис в устойчивые ассоциации: команды, порядок выполнения, агрегатные функции и логические операторы запоминаются быстрее и надежнее.
 
-### SQL Memory Match
+### Поиск SQL-пар
 
 Поиск пар SQL-понятий, команд и объяснений закрепляет базовые концепции курса.
 
-### SQL Query Builder
+### Конструктор SQL-запросов
 
 Сборка запросов из блоков развивает понимание структуры SELECT, WHERE, GROUP BY и HAVING.
 
-### SQL Bug Hunter
+### Охотник за SQL-ошибками
 
 Поиск и исправление ошибок в SQL-запросах тренирует внимание к деталям и логике.
+
+### SQL-дуэль
+
+Быстрые раунды на время проверяют, насколько точно вы читаете запросы и предсказываете их результат.
 
 ### Практика после теории
 

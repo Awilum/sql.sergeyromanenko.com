@@ -1,6 +1,6 @@
 ---
-title: "SQL Query Builder"
-seo_title: "SQL Query Builder: игра по курсу «SQL Введение» — SQL с нуля до результата"
+title: "Конструктор SQL-запросов"
+seo_title: "Конструктор SQL-запросов: игра по курсу «SQL Введение» — SQL с нуля до результата"
 description: "Собирайте SQL-запросы из блоков: SELECT, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT. 10 модулей и 74 задания по всем главам курса «SQL Введение» с проверкой порядка частей запроса."
 canonical_url: "https://sql.sergeyromanenko.com/games/query-builder/"
 markdown_url: "https://sql.sergeyromanenko.com/games/query-builder/index.md"
@@ -10,7 +10,7 @@ robots: "index, follow, max-image-preview:large"
 author: "Сергей Романенко"
 ---
 
-# SQL Query Builder
+# Конструктор SQL-запросов
 
 Собирайте SQL-запросы из перетасованных блоков по материалам курса [«SQL Введение»](https://sql.sergeyromanenko.com/courses/sql-introduction/) и получайте сертификат после прохождения всех заданий.
 
@@ -64,5 +64,7 @@ author: "Сергей Романенко"
 10. 10 **Выпускной экзамен:** Полные запросы из изученных частей · 6 заданий
 
 [Перейти к курсу «SQL Введение» →](https://sql.sergeyromanenko.com/courses/sql-introduction/)
+
+[«SQL-дуэль»: вопросы на время](https://sql.sergeyromanenko.com/games/sql-query-fighter/)
 
 [Все игры каталога](https://sql.sergeyromanenko.com/games/)

@@ -38,9 +38,10 @@ author: "Сергей Романенко"
   - [Сертификаты](https://sql.sergeyromanenko.com/certificate/) — Именные сертификаты тренажёра, тематических миссий и игр — PNG и передача по ссылке
   - [Промокоды](https://sql.sergeyromanenko.com/promo-codes/) — Действующие промокоды на SQL-курсы
   - [Игры](https://sql.sergeyromanenko.com/games/) — Интерактивные игры для закрепления SQL-навыков
-    - [SQL Memory Match](https://sql.sergeyromanenko.com/games/memory-match/)
-    - [SQL Query Builder](https://sql.sergeyromanenko.com/games/query-builder/)
-    - [SQL Bug Hunter](https://sql.sergeyromanenko.com/games/sql-bug-hunter/)
+    - [Поиск SQL-пар](https://sql.sergeyromanenko.com/games/memory-match/)
+    - [Конструктор SQL-запросов](https://sql.sergeyromanenko.com/games/query-builder/)
+    - [Охотник за SQL-ошибками](https://sql.sergeyromanenko.com/games/sql-bug-hunter/)
+    - [SQL-дуэль](https://sql.sergeyromanenko.com/games/sql-query-fighter/)
   - [Инструменты](https://sql.sergeyromanenko.com/tools/) — Бесплатные браузерные инструменты для работы с SQL
     - [Разбор SQL-запроса](https://sql.sergeyromanenko.com/tools/sql-explainer/) — Разберите SQL-запрос по частям. Узнайте, как работают FROM, JOIN, WHERE, GROUP BY и HAVING и в каком логическом порядке обрабатываются данные.
     - [SQL Редактор](https://sql.sergeyromanenko.com/tools/sql-editor/) — Пишите и выполняйте SQL-запросы прямо в браузере. Создавайте и импортируйте базы SQLite, изучайте структуру таблиц и экспортируйте результаты в JSON, CSV, Excel и другие форматы.

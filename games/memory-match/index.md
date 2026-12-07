@@ -1,6 +1,6 @@
 ---
-title: "SQL Memory Match"
-seo_title: "SQL Memory Match: игра по курсу «SQL Введение» — SQL с нуля до результата"
+title: "Поиск SQL-пар"
+seo_title: "Поиск SQL-пар: игра по курсу «SQL Введение» — SQL с нуля до результата"
 description: "Интерактивная игра на поиск пар для закрепления основ SQL: команды, функции, фильтрация, агрегаты. Тренируйте память и проверяйте знания курса «SQL Введение»."
 canonical_url: "https://sql.sergeyromanenko.com/games/memory-match/"
 markdown_url: "https://sql.sergeyromanenko.com/games/memory-match/index.md"
@@ -10,7 +10,7 @@ robots: "index, follow, max-image-preview:large"
 author: "Сергей Романенко"
 ---
 
-# SQL Memory Match
+# Поиск SQL-пар
 
 Интерактивная игра для закрепления материала курса [«SQL Введение»](https://sql.sergeyromanenko.com/courses/sql-introduction/): сопоставляйте команды, ключевые слова, конструкции и их значения.
 
@@ -26,7 +26,7 @@ author: "Сергей Романенко"
 
 ### Как играть
 
-SQL Memory Match помогает закрепить материал курса «SQL Введение» в формате игры на поиск совпадений. Выберите уровень сложности и подходящий режим игры.
+«Поиск SQL-пар» помогает закрепить материал курса «SQL Введение» в формате игры на поиск совпадений. Выберите уровень сложности и подходящий режим игры.
 
 ### Режим без ограничения времени
 

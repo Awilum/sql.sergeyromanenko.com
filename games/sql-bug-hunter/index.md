@@ -1,6 +1,6 @@
 ---
-title: "SQL Bug Hunter"
-seo_title: "SQL Bug Hunter: игра по курсу «SQL Введение» — SQL с нуля до результата"
+title: "Охотник за SQL-ошибками"
+seo_title: "Охотник за SQL-ошибками: игра по курсу «SQL Введение» — SQL с нуля до результата"
 description: "Детектив сломанных запросов: ожидаемый результат против фактического, реальные данные учебной базы «Игроки», 18 расследований по темам курса «SQL Введение» и сертификат по завершении."
 canonical_url: "https://sql.sergeyromanenko.com/games/sql-bug-hunter/"
 markdown_url: "https://sql.sergeyromanenko.com/games/sql-bug-hunter/index.md"
@@ -10,7 +10,7 @@ robots: "index, follow, max-image-preview:large"
 author: "Сергей Романенко"
 ---
 
-# SQL Bug Hunter
+# Охотник за SQL-ошибками
 
 Детектив сломанных запросов. Сравнивайте ожидаемый и фактический результат, находите ошибку и исправляйте SQL по материалам курса [«SQL Введение»](https://sql.sergeyromanenko.com/courses/sql-introduction/). Сертификат — после прохождения всех 18 дел.
 
@@ -56,6 +56,8 @@ author: "Сергей Романенко"
 
 [Перейти к курсу «SQL Введение» →](https://sql.sergeyromanenko.com/courses/sql-introduction/)
 
-[SQL Query Builder — сборка запросов из блоков](https://sql.sergeyromanenko.com/games/query-builder/)
+[«Конструктор SQL-запросов»: сборка запросов из блоков](https://sql.sergeyromanenko.com/games/query-builder/)
+
+[«SQL-дуэль»: вопросы на время](https://sql.sergeyromanenko.com/games/sql-query-fighter/)
 
 [Все игры каталога](https://sql.sergeyromanenko.com/games/)
