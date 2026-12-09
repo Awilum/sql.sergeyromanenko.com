@@ -34,30 +34,6 @@ author: "Сергей Романенко"
 
 [Открыть песочницу →](https://sql.sergeyromanenko.com/sandbox/)
 
-## Экосистема обучения SQL
-
-Справочник — часть единой учебной системы. Книга даёт теорию, курс — практику с проверкой, песочницы — эксперименты, база данных — исходные данные.
-
-Книга «SQL Введение»
-
-Полная теория онлайн, бесплатно
-
-Бесплатный курс на Stepik
-
-Задания с проверкой и прогрессом
-
-Онлайн-песочница
-
-SQLite в браузере, две учебные базы
-
-Офлайн-песочница
-
-Терминал, Python, Textual, SQLite
-
-Учебная база данных
-
-SQLite, MySQL, 6 SQL-примеров
-
 Основы выборки
 
 ## 01 SELECT
@@ -484,7 +460,13 @@ ORDER BY price DESC;
 
 [Открыть песочницу →](https://sql.sergeyromanenko.com/sandbox/)
 
+[Книга «SQL Введение» →](https://sql.sergeyromanenko.com/books/sql-introduction/)
+
 [Бесплатный курс «SQL Введение» →](https://sql.sergeyromanenko.com/courses/sql-introduction/)
+
+[Офлайн-песочница →](https://sql.sergeyromanenko.com/sandbox/offline/)
+
+[Учебная база данных →](https://sql.sergeyromanenko.com/database/)
 
 [Учебный путь по этапам →](https://sql.sergeyromanenko.com/roadmap/)
 

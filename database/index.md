@@ -360,7 +360,7 @@ SQL Introduction Database создана не сама по себе. Она с�
 - [Офлайн-песочница](https://sql.sergeyromanenko.com/sandbox/offline/)
   Практикуйтесь локально в терминале без интернета после установки.
 - [Справочник по SQL](https://sql.sergeyromanenko.com/reference/)
-  Синтаксис, примеры и шаблоны для копирования.
+  Синтакси и примеры для копирования.
 
 SQL INTRODUCTION DATABASE
 
