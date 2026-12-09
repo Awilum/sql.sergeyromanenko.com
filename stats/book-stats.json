@@ -1,10 +1,10 @@
 {
-  "totalDownloads": 1662,
+  "totalDownloads": 1687,
   "releases": [
     {
       "tag_name": "v1.0.6",
       "published_at": "2026-12-04T18:31:04Z",
-      "downloads": 18,
+      "downloads": 42,
       "assets": [
         "sql-introduction.epub",
         "sql-introduction.pdf"
@@ -22,7 +22,7 @@
     {
       "tag_name": "v1.0.3",
       "published_at": "2026-07-04T13:43:09Z",
-      "downloads": 116,
+      "downloads": 117,
       "assets": [
         "sql-introduction.epub",
         "sql-introduction.pdf"
@@ -47,5 +47,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T12:12:44.495Z"
+  "updatedAt": "2026-12-09T13:09:16.287Z"
 }

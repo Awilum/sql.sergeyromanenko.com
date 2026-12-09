@@ -34,6 +34,8 @@ author: "Сергей Романенко"
     - [Проверка](https://sql.sergeyromanenko.com/roadmap/#stage-7) — Проверка знаний и подготовка к собеседованию по SQL
   - [Отзывы](https://sql.sergeyromanenko.com/reviews/) — Отзывы учащихся о SQL-курсах: реальные впечатления без правок и сокращений
   - [Песочница SQL](https://sql.sergeyromanenko.com/sandbox/) — SQLite в браузере с учебными базами
+  - [Офлайн-песочница](https://sql.sergeyromanenko.com/sandbox/offline/) — SQL Introduction Sandbox — терминальное приложение на Python и SQLite
+  - [Учебная база данных](https://sql.sergeyromanenko.com/database/) — SQL Introduction Database — 50 записей, SQLite, MySQL, 6 SQL-примеров
   - [Тренажёр SQL](https://sql.sergeyromanenko.com/trainer/) — 39 практических задач с проверкой, достижения и сертификаты
   - [Сертификаты](https://sql.sergeyromanenko.com/certificate/) — Именные сертификаты тренажёра, тематических миссий и игр — PNG и передача по ссылке
   - [Промокоды](https://sql.sergeyromanenko.com/promo-codes/) — Действующие промокоды на SQL-курсы

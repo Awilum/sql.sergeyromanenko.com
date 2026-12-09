@@ -59,6 +59,44 @@ SQL Введение — это только начало. Полная прог
 
 [Перейти к полной программе →](https://sql.sergeyromanenko.com/courses/sql-from-zero-to-hero/)
 
+## Продолжить практику SQL
+
+Книга даёт теорию. Для закрепления знаний используйте бесплатный курс, песочницы и справочник — все они работают с одной учебной базой «Игроки».
+
+Бесплатный курс на Stepik
+
+Интерактивные задания с проверкой
+
+Онлайн-песочница SQL
+
+SQLite в браузере, базы «Игроки» и «Интернет-магазин»
+
+Офлайн-песочница для терминала
+
+Python, Textual, SQLite — работает без интернета
+
+Учебная база данных
+
+SQLite-файл, MySQL-скрипты, 6 SQL-примеров
+
+Справочник по SQL
+
+Синтаксис, примеры, шаблоны для копирования
+
+## База данных книги
+
+Все примеры книги выполняются на одной учебной базе «Игроки»: таблица `players`, ровно 50 записей. База опубликована отдельно — её можно скачать, открыть в SQLite или загрузить в MySQL.
+
+[База данных на GitHub →](https://github.com/Awilum/sql-introduction-database)
+
+[Скачать SQLite →](https://github.com/Awilum/sql-introduction-database/raw/master/database/sqlite/sql-introduction.sqlite)
+
+[Скрипты MySQL →](https://github.com/Awilum/sql-introduction-database/tree/master/database/mysql)
+
+[Офлайн-песочница SQL Introduction Sandbox →](https://github.com/Awilum/sql-introduction-sandbox)
+
+Ту же базу можно исследовать в [песочнице в браузере](https://sql.sergeyromanenko.com/sandbox/) (SQLite без установки) или локально в терминале с [SQL Introduction Sandbox](https://github.com/Awilum/sql-introduction-sandbox) — те же 50 игроков, полностью офлайн. Подробнее на странице [учебной базы данных](https://sql.sergeyromanenko.com/database/).
+
 О книге
 
 Автор — Сергей Романенко. Книга написана как дополнение к бесплатному курсу «SQL Введение» на Stepik.
@@ -79,9 +117,9 @@ SQL Введение — это только начало. Полная прог
 
 Загрузки книги
 
-1 662 PDF + EPUB
+1 687 PDF + EPUB
 
-Источник: GitHub API · обновлено 7 декабря 2026 г.
+Источник: GitHub API · обновлено 9 декабря 2026 г.
 
 [PDF + EPUB](https://github.com/Awilum/sql-introduction/releases)
 
